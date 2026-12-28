@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio | Esa Widya Putri Herwantoro</title>
+  <title>Portfolio | Esa </title>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <style>
 /* ===== 1. Variabel warna ===== */
@@ -131,12 +131,15 @@ body { background: var(--navy) linear-gradient(160deg, var(--navy) 60%, var(--da
 .card-body summary::-webkit-details-marker { display: none; }
 .card-body details p { margin: 1rem 0 0; }
 @media (max-width: 768px) { .frame::before { inset: 10px -10px -10px 10px; } }
+
+/* Empat skill card sejajar di layar lebar */
+@media (min-width: 901px) { #skill .grid { grid-template-columns: repeat(4, 1fr); } }
   </style>
 </head>
 <body>
   <!-- ========== NAVBAR ========== -->
   <header class="navbar">
-    <a class="brand" href="#home">Esa Widya</a>
+    <a class="brand" href="#home">Esa</a>
     <nav aria-label="Navigasi utama">
       <ul class="nav-links">
         <li><a href="#home">Home</a></li>
@@ -156,7 +159,7 @@ body { background: var(--navy) linear-gradient(160deg, var(--navy) 60%, var(--da
         <h1 class="hero-name">ESA WIDYA PUTRI HERWANTORO</h1>
         <p class="role">Coffee Enthusiast | Barista | Creative Learner</p>
         <p class="tagline">Turning Coffee into Art, One Cup at a Time.</p>
-        <p class="lead">Saya tertarik pada dunia kopi, mulai dari proses meracik hingga menghias cangkir dengan latte art.</p>
+        <p class="lead">Saya tertarik pada dunia kopi, mulai dari proses meracik hingga menghias kopi latte art.</p>
         <div class="actions">
           <a class="btn" href="#about">About Me</a>
           <a class="btn btn-outline" href="#skill">Explore My Skills</a>
@@ -174,7 +177,7 @@ body { background: var(--navy) linear-gradient(160deg, var(--navy) 60%, var(--da
       </figure>
       <article>
         <h2 class="title">About Me</h2>
-        <p>Hello! Saya Esa Widya Putri Herwantoro. Saya adalah seseorang yang memiliki ketertarikan dalam dunia kopi, khususnya dalam proses meracik kopi dan seni latte art. Bagi saya, kopi bukan hanya sekadar minuman, tetapi juga sebuah karya yang membutuhkan kreativitas, ketelitian, dan kesabaran.</p>
+        <p>Hello! Saya Esa Widya Putri Herwantoro. Saya menyukai cara meracik kopi dan latte art. Ada kepuasan tersendiri dalam memadukan cita rasa kopi dengan kreativitas visual. Bagi saya, setiap cangkir kopi adalah sebuah karya seni yang memiliki cerita dan keunikannya sendiri.latte art juga mengajarkan kita kesabaran, ketelitian dalam melukis kopi.</p>
         <p>Saya senang mempelajari hal-hal baru, mengembangkan kemampuan, serta mencoba berbagai teknik dalam menyajikan kopi. Melalui portofolio ini, saya ingin memperkenalkan kemampuan, kreativitas, dan perjalanan saya dalam dunia kopi.</p>
         <dl class="bio card">
           <dt>Nama</dt><dd>Esa Widya Putri Herwantoro</dd>
@@ -193,7 +196,7 @@ body { background: var(--navy) linear-gradient(160deg, var(--navy) 60%, var(--da
       </div>
       <div class="grid">
         <article class="card skill-card">
-          <h3>Coffee Brewing</h3>
+          <h3>Pembuatan kopi</h3>
           <p>Memiliki kemampuan dalam meracik dan menyajikan kopi dengan memperhatikan proses pembuatan serta cita rasa.</p>
         </article>
         <article class="card skill-card">
@@ -203,6 +206,10 @@ body { background: var(--navy) linear-gradient(160deg, var(--navy) 60%, var(--da
         <article class="card skill-card">
           <h3>Coffee Preparation</h3>
           <p>Memahami proses persiapan bahan dan peralatan sebelum membuat minuman kopi.</p>
+        </article>
+        <article class="card skill-card">
+          <h3>Cafe Exploring</h3>
+          <p>Suka mendatangi cafe-cafe terbaru di Bandung untuk mencoba menu setiap kopi dan mencari inspirasi penyajian.</p>
         </article>
       </div>
     </section>
@@ -219,11 +226,11 @@ body { background: var(--navy) linear-gradient(160deg, var(--navy) 60%, var(--da
           <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 260'%3E%3Crect width='400' height='260' fill='%23133B5C'/%3E%3Ccircle cx='200' cy='130' r='105' fill='%23F1F4F8'/%3E%3Ccircle cx='200' cy='130' r='82' fill='%239C6B43'/%3E%3Ccircle cx='200' cy='130' r='45' fill='%23C49A6C'/%3E%3C/svg%3E" alt="Basic Coffee Making">
           <div class="card-body">
             <p class="category">Brewing</p>
-            <h3>Basic Coffee Making</h3>
-            <p>Dokumentasi proses meracik dan menyajikan minuman kopi.</p>
+            <h3>Basic pembuatan kopi</h3>
+            <p>Dokumentasi hasil saya membuat Americano.</p>
             <details>
               <summary class="btn">View Project</summary>
-              <p>Tahapannya: menyiapkan alat, menakar dan menggiling kopi, menyeduh, lalu menyajikan.</p>
+              <p>Menyiapkan secangkir Americano dengan perpaduan espresso dan air panas, mengutamakan keseimbangan rasa, aroma, dan kualitas penyajian..</p>
             </details>
           </div>
         </article>
@@ -244,12 +251,12 @@ body { background: var(--navy) linear-gradient(160deg, var(--navy) 60%, var(--da
           <!-- Ganti src dengan nama file fotomu -->
           <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 260'%3E%3Crect width='400' height='260' fill='%23133B5C'/%3E%3Ccircle cx='200' cy='130' r='105' fill='%23F1F4F8'/%3E%3Ccircle cx='200' cy='130' r='82' fill='%239C6B43'/%3E%3Cpath d='M200 185C130 140 150 60 200 105C250 60 270 140 200 185Z' fill='%23F6E8D5'/%3E%3C/svg%3E" alt="Coffee Presentation">
           <div class="card-body">
-            <p class="category">Penyajian</p>
-            <h3>Coffee Presentation</h3>
-            <p>Dokumentasi hasil penyajian minuman kopi dengan tampilan yang menarik.</p>
+            <p class="category">Explore</p>
+            <h3>Cafe Bandung</h3>
+            <p>Dokumentasi saya cafe di Bandung.</p>
             <details>
               <summary class="btn">View Project</summary>
-              <p>Fokus pada pemilihan cangkir, kebersihan sajian, dan tampilan akhir.</p>
+              <p>Saya suka mencari atau mendatangin cafe cafe baru yang ada di bandung </p>
             </details>
           </div>
         </article>
@@ -260,14 +267,14 @@ body { background: var(--navy) linear-gradient(160deg, var(--navy) 60%, var(--da
     <section id="contact" class="section">
       <div class="heading">
         <h2 class="title">Let's Connect!</h2>
-        <p>Feel free to reach out and connect with me. I would love to share ideas, experiences, and learn new things together.</p>
+        <p>Terima kasih telah mengunjungi portofolio saya. Jangan ragu untuk menghubungi saya jika ingin berdiskusi, berkolaborasi, atau sekadar bertukar ide.</p>
       </div>
       <div class="split">
         <!-- Ganti dengan email, username, dan nomor asli -->
         <ul class="contact-list">
-          <li class="card"><span>Email</span><a href="mailto:emailkamu@example.com">emailkamu@example.com</a></li>
-          <li class="card"><span>Instagram</span><a href="https://instagram.com/username" target="_blank" rel="noopener">@username</a></li>
-          <li class="card"><span>WhatsApp</span><a href="https://wa.me/62XXXXXXXXXXX" target="_blank" rel="noopener">+62 XXX-XXXX-XXXX</a></li>
+          <li class="card"><span>Email</span><a href="mailto:esawidyaputriherwantoro@gmail.com">esawidyaputriherwantoro@gmail.com</a></li>
+          <li class="card"><span>Instagram</span><a href="https://www.instagram.com/esawidya__?fqnt=MThremUweXFtenZ2NA==" target="_blank" rel="noopener">@esawidya__</a></li>
+          <li class="card"><span>WhatsApp</span><a href="https://wa.me/6281395720707?s=t" target="_blank" rel="noopener">+6281395720707</a></li>
         </ul>
         <!-- Form hanya tampilan, tidak mengirim pesan -->
         <form class="card form">

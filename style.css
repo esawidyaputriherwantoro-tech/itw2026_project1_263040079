@@ -123,3 +123,6 @@ body { background: var(--navy) linear-gradient(160deg, var(--navy) 60%, var(--da
 .card-body summary::-webkit-details-marker { display: none; }
 .card-body details p { margin: 1rem 0 0; }
 @media (max-width: 768px) { .frame::before { inset: 10px -10px -10px 10px; } }
+
+/* Empat skill card sejajar di layar lebar */
+@media (min-width: 901px) { #skill .grid { grid-template-columns: repeat(4, 1fr); } }
